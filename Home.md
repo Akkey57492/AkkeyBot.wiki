@@ -1,1 +1,3 @@
-Welcome to the AkkeyBot wiki!
+# AkkeyBot
+AkkeyBotのWikiへようこそ!
+Wikiではいくつかの便利な情報や使い方を見ることができます。
