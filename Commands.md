@@ -1,16 +1,4 @@
 # コマンドリスト
-## update
-### 説明
-これまでの変更ログ(アップデート)を確認できます。
-### 権限
-EVERYONE
-### 構文
-update
-### 注意
-既にこのコマンドは削除されています。
-
-<hr>
-
 ## say
 ### 説明
 Botに通常のメッセージ、またはEmbedを送信させることができます。
@@ -23,7 +11,7 @@ say <type(msg / embed)(require)> <message(require)>
 ### 説明
 メンションしたロールの権限を確認できます。
 ### 権限
-ADMINISTRATOR
+EVERYONE
 ### 構文
 roleper <role(mention)(require)>
 
@@ -33,7 +21,7 @@ roleper <role(mention)(require)>
 ### 説明
 メンションしたメンバーの権限を確認できます。
 ### 権限
-ADMINISTRATOR
+EVERYONE
 ### 構文
 memberper <member(mention)(require)>
 
@@ -45,18 +33,6 @@ EVERYONE
 ### 構文
 getmcsv <type(normal / query)(require)> <server address(require)> <port(server port/ query port)(require)>
 
-<hr>
-
-## getmojang
-### 説明
-Mojang公式サーバー(認証サーバー)等のステータスを確認します。
-### 権限
-EVERYONE
-### 構文
-getmojang
-
-<hr>
-
 ## serach
 ### 説明
 指定したユーザーの情報を確認します。<br>
@@ -67,8 +43,6 @@ EVERYONE
 ### 構文
 serach <user(mention / id / "me")(require)>
 
-<hr>
-
 ## banlist
 ### 説明
 実行したサーバーのbanユーザーを全員表示します。
@@ -77,8 +51,6 @@ ADMINISTRATOR
 ### 構文
 banlist
 
-<hr>
-
 ## kick
 ### 説明
 メンションしたユーザーをサーバーからKickします。
@@ -86,8 +58,6 @@ banlist
 KICK_MEMBERS
 ### 構文
 kick <member(mention)(require)>
-
-<hr>
 
 ## tempban
 ### 説明
@@ -98,8 +68,6 @@ BAN_MEMBERS
 ### 構文
 tempban <user(mention / id)(require)> <time(example: 1d)(require)> <reason(recommended)>
 
-<hr>
-
 ## ban
 ### 説明
 指定したユーザーをBanします。
@@ -107,8 +75,6 @@ tempban <user(mention / id)(require)> <time(example: 1d)(require)> <reason(recom
 BAN_MEMBERS
 ### 構文
 ban <user(mention / id)(require)> <reason(recommended)>
-
-<hr>
 
 ## unban
 ### 説明
@@ -118,8 +84,6 @@ ADMINISTRATOR
 ### 構文
 unban <user(id)(require)>
 
-<hr>
-
 ## report
 ### 説明
 Botのバグをその場で簡単に報告します。
@@ -128,17 +92,13 @@ EVERYONE
 ### 構文
 report <content(require)>
 
-<hr>
-
 ## ping
 ### 説明
 BotからDiscordまでのPing値を計測します。
 ### 権限
 EVERYONE
 ### 構文
-ping <type(normal / float)>
-
-<hr>
+ping
 
 ## slowmode
 ### 説明
@@ -148,8 +108,6 @@ ADMINISTRATOR
 ### 構文
 slowmode <seconds(example: 60 / max: 21600)(require)>
 
-<hr>
-
 ## lookup
 ### 説明
 IPの情報を特定します。
@@ -157,8 +115,6 @@ IPの情報を特定します。
 EVERYONE
 ### 構文
 lookup <ip(ip / domain)>
-
-<hr>
 
 ## mute
 ### 説明
@@ -168,8 +124,6 @@ ADMINISTRATOR
 ### 構文
 mute <type(set / mute / unmute)(require)> <id(roleid / userid)(require)>
 
-<hr>
-
 ## qi
 ### 説明
 Botの招待リンクを取得します。
@@ -177,38 +131,6 @@ Botの招待リンクを取得します。
 EVERYONE
 ### 構文
 qi <bot(mention)(require)> <permissions(recommended)>
-
-<hr>
-
-## nitroc
-### 説明
-nitroのコードを指定すると有効性を確認できます。
-### 権限
-EVERYONE
-### 構文
-nitroc <nitro code(require)>
-
-<hr>
-
-## tokenec
-### 説明
-指定したtokenの有効性を確認します。
-### 権限
-EVERYONE
-### 構文
-tokenec <token(user)(require)>
-
-<hr>
-
-## tokenc
-### 説明
-指定したtokenの情報を取得します。
-### 権限
-EVERYONE
-### 構文
-tokenc <token(user)(require)>
-
-<hr>
 
 ## dupe
 ### 説明
